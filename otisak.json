@@ -1,0 +1,13 @@
+{
+ "teme": {
+  "basic-concepts": "ce38f2dbd45811a16d13def7aad672b029b1590431d051735538a6b73daa02c0",
+  "closures-iterators-smart-pointers": "71c2643efcb96b5cb9397fa4b8b56f960d7de5e397806e48bb4f85a7dd6558be",
+  "collections-patterns-files": "52ae9f814bc1403c356e10415926a81666f4b4a113176e892ba400d3e092ba7e",
+  "concurrency-async": "8db4fd739ff7538354d8bdcc4d62055cd672e01e0d1450e165b4cb858b2495bd",
+  "exam-1-prep": "c04fb2db30b89eacca8277a329ee0c7d76b60f60aecab11675d9d2c6293d1b90",
+  "intro-to-rust": "c613051e97da517c145732fa3e778f9cd36e992607953a76cdb00c4e52f80390",
+  "ownership": "e3ef641ff427e8ff0b8aabbe601d9b90d723c98d8634aaeca678e1038dd8045e",
+  "structs-enums": "44ee9545bb4fa1d5217ad7a874bbd58d4b74e5300e7cabbab07385b5312c7ea3",
+  "traits-lifetimes-errors": "d8dbfa022eb14213b9ad6d8e3564f110fad8aff9d721bd69dff5b55f398cbd4a"
+ }
+}
